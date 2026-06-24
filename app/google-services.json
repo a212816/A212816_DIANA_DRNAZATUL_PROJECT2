@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "119669669091",
+    "project_id": "surplusly-cbf80",
+    "storage_bucket": "surplusly-cbf80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:119669669091:android:99e1a923e37d33f7dfd9d6",
+        "android_client_info": {
+          "package_name": "com.example.a212816_diana_drnazatul_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBA-wXmWA-RaB1YP2R--w2frimEtVo8h2g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
